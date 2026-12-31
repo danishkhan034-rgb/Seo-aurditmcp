@@ -1,0 +1,43 @@
+SEOScore MCP v0.1.0 — local validation
+Python 3.12.16; Linux; network tests use fixtures/mocks; MCP stdio roundtrip executed.
+Windows and live website/GSC testing remain pending.
+
+test_compare (test_seoscore.AuditTests.test_compare) ... ok
+test_crawl_dedup (test_seoscore.AuditTests.test_crawl_dedup) ... ok
+test_extraction (test_seoscore.AuditTests.test_extraction) ... ok
+test_findings (test_seoscore.AuditTests.test_findings) ... ok
+test_geo (test_seoscore.AuditTests.test_geo) ... ok
+test_internal (test_seoscore.AuditTests.test_internal) ... ok
+test_links (test_seoscore.AuditTests.test_links) ... ok
+test_local (test_seoscore.AuditTests.test_local) ... ok
+test_nonhtml (test_seoscore.AuditTests.test_nonhtml) ... ok
+test_overlap (test_seoscore.AuditTests.test_overlap) ... ok
+test_page (test_seoscore.AuditTests.test_page) ... ok
+test_report (test_seoscore.AuditTests.test_report) ... ok
+test_robots_audit (test_seoscore.AuditTests.test_robots_audit) ... ok
+test_sitemap (test_seoscore.AuditTests.test_sitemap) ... ok
+test_sitemap_entities_blocked (test_seoscore.AuditTests.test_sitemap_entities_blocked) ... ok
+test_allowlist (test_seoscore.GSCTests.test_allowlist) ... ok
+test_analysis (test_seoscore.GSCTests.test_analysis) ... ok
+test_api_mocked (test_seoscore.GSCTests.test_api_mocked) ... ok
+test_bad_numbers (test_seoscore.GSCTests.test_bad_numbers) ... ok
+test_cli_csv (test_seoscore.GSCTests.test_cli_csv) ... ok
+test_credentials_required (test_seoscore.GSCTests.test_credentials_required) ... ok
+test_stdio_protocol (test_seoscore.MCPTests.test_stdio_protocol) ... /opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/pydantic_settings/sources/utils.py:47: IncompleteFieldDefinitionWarning: Field 'lifespan' has an incomplete definition: its annotation contains an unresolved forward reference, so settings sources may fail to correctly resolve its value. Call `model_rebuild()` on the model where the field is defined, once all the referenced types are defined.
+test_dns_nonpublic (test_seoscore.NetworkTests.test_dns_nonpublic) ... ok
+test_invalid (test_seoscore.NetworkTests.test_invalid) ... ok
+test_mixed_dns_blocked (test_seoscore.NetworkTests.test_mixed_dns_blocked) ... ok
+test_normalize (test_seoscore.NetworkTests.test_normalize) ... ok
+test_pinned_connection (test_seoscore.NetworkTests.test_pinned_connection) ... ok
+test_public_dns (test_seoscore.NetworkTests.test_public_dns) ... ok
+test_redirect_banned_path (test_seoscore.NetworkTests.test_redirect_banned_path) ... ok
+test_redirect_loop (test_seoscore.NetworkTests.test_redirect_loop) ... ok
+test_redirect_outside_scope (test_seoscore.NetworkTests.test_redirect_outside_scope) ... ok
+test_request_budget (test_seoscore.NetworkTests.test_request_budget) ... ok
+test_robots_blocks (test_seoscore.NetworkTests.test_robots_blocks) ... ok
+test_robots_longest_match_and_wildcard (test_seoscore.NetworkTests.test_robots_longest_match_and_wildcard) ... ok
+test_robots_missing_allows (test_seoscore.NetworkTests.test_robots_missing_allows) ... ok
+test_robots_specific_group (test_seoscore.NetworkTests.test_robots_specific_group) ... ok
+test_robots_unavailable_fails_closed (test_seoscore.NetworkTests.test_robots_unavailable_fails_closed) ... ok
+Ran 37 tests in 1.104s
+OK

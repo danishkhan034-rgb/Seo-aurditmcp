@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "seoscore-mcp"
+version = "0.1.0"
+description = "Evidence-first SEO audits for AI assistants, with a local MCP server and CLI"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{name = "Danish Khan"}]
+dependencies = ["mcp>=1.29.0,<2", "httpx>=0.27,<1"]
+keywords = ["seo", "mcp", "technical-seo", "search-console", "crawler"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Programming Language :: Python :: 3",
+  "Topic :: Internet :: WWW/HTTP :: Indexing/Search",
+]
+[project.scripts]
+seoscore = "seoscore_mcp.cli:main"
+seoscore-mcp = "seoscore_mcp.server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

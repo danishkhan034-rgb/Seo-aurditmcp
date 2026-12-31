@@ -1,0 +1,5 @@
+query,page,clicks,impressions,position
+gutter service,https://example.com/,12,400,7.3
+gutter service,https://example.com/service,3,90,12.4
+gutter installation,https://example.com/install,18,200,4.8
+gutter cleaning,https://example.com/cleaning,4,115,14.7
